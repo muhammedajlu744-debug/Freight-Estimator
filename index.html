@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Freight Calculator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="container">
+    <h2 class="title">
+      <span class="icon">📦</span> Freight Estimator
+    </h2>
+
+    <div class="grid">
+      <input type="number" id="length" placeholder="Length (cm)">
+      <input type="number" id="width" placeholder="Width (cm)">
+      <input type="number" id="height" placeholder="Height (cm)">
+      <input type="number" id="weight" placeholder="Weight per piece (kg)">
+    </div>
+
+    <input type="number" id="pieces" placeholder="Pieces">
+
+    <button onclick="calculate()">Calculate</button>
+
+    <!-- RESULTS AREA (STAYS INSIDE WHITE BOX) -->
+    <div id="result" class="result"></div>
+  </div>
+  <script src="script.js"></script>
+</body>
